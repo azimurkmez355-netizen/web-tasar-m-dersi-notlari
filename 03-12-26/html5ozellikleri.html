@@ -1,0 +1,68 @@
+<html>
+	<head>
+		<title> HTML özellikleri </title>
+		<meta charset="UTF-8">
+		<meta name="google" content="notranslate">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+		<style>
+			body{
+				font-family: Poppins, sans-serif;
+				background-color: #f0f2f5;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				gap: 20px;
+				min-height: 100vh;
+				margin: 0;
+			}
+			.kutu{
+				background-color: black;
+				width: 500px; 
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				overflow: hidden;
+				border: 3px solid red;
+				border-radius: 10px;
+			}
+			.ortalama{
+				color: white;
+				margin: 0;
+			}
+			.kutu img{
+				max-width: 100%;
+				max-height: 92%;
+				border: 1px solid white;
+				border-radius: 10px;
+			}
+			.h2renk{
+				background-color: lightgreen;
+			}
+			.div1renk{
+				width: 100%;
+				background-color: lightblue;
+			}
+			.div1renk p{
+				background-color: blue;
+			}
+		</style>
+	</head>
+		
+	<body>	
+		<div contenteditable="true" class="kutu">
+			<p class="ortalama">Yazi</p>
+		</div>
+
+		<div contenteditable="true" class="kutu">
+			<img src="resim.jpg">
+		</div>
+		
+		<h3> Örnek 2(dir özelligi)</h3>
+		<h2 class="h2renk">Buradaki h2 başlıgının arka plan rengi "background-color:lightgreen" olarak ayarlanmıştır.</h2>
+		<div class="div1renk">
+			Bu ifade div özelligi içinde yazılmıştır.
+			<p>bu paragraf (div) içinde yazılmıştır ancak kendine ait arka plan rengi vardır.</p>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,104 @@
+<html>
+	<head>
+		<title> Link Yönlendirme </title>
+		<meta charset="UTF-8">
+		<meta name="google" content="notranslate">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+		<style>
+			body{
+				font-family: Poppins;
+			}
+			
+			.tablo{
+				border-radius: 10px; 
+				margin: 20px 0;
+				display: inline-table;
+				border-collapse: collapse;
+				text-align: center;
+			}
+		</style>
+		
+	</head>
+
+	<body>
+		<h5>Örnek 4 (Colspan-Rowspan örneği)</h1>
+		<table border="1" cellpadding="20" class="tablo">
+			<tbody>
+				<tr>
+					<td colspan="2">A</td>
+					<td>C</td>
+					<td>D</td>
+				</tr>
+				<tr>
+					<td colspan="3">E</td>
+					<td>H</td>
+				</tr>
+				<tr>
+					<td>I</td>
+					<td>J</td>
+					<td>K</td>
+					<td>L</td>
+				</tr>
+			</tbody>
+		</table>
+		<table border="1" cellpadding="20" class="tablo">
+			<tbody>
+				<tr>
+					<td>A</td>
+					<td>B</td>
+					<td rowspan="3">C</td>
+					<td>D</td>
+				</tr>
+				<tr>
+					<td rowspan="2">E</td>
+					<td>F</td>
+					
+					<td>H</td>
+					
+				</tr>
+				<tr>
+					<td>J</td>
+					<td>L</td>
+				</tr>
+			</tbody>
+		</table>
+		<table border="2" class="tablo">
+			<thead>Okul Menüsü</thead>
+			<tbody>
+				<tr>
+					<td colspan="2">Name</td>
+					<td>Class</td>
+					<td>School</td>
+				</tr>
+				<tr>
+					<td rowspan="2">Alice</td>
+					<td rowspan="2">Brown</td>
+					<td>11</td>
+					<td rowspan="2">MVM School</td>
+				</tr>
+				<tr>
+					<td>A</td>
+				</tr>
+				<tr>
+					<td rowspan="2">John</td>
+					<td rowspan="2">Doe</td>
+					<td>3</td>
+					<td rowspan="2">LMS School</td>
+				</tr>
+				<tr>
+					<td>B</td>
+				</tr>
+				<tr>
+					<td rowspan="2">Jane</td>
+					<td rowspan="2">Smith</td>
+					<td>5</td>
+					<td rowspan="2">SCPM School</td>
+				</tr>
+				<tr>
+					<td>A</td>
+				</tr>
+				
+			</tbody>
+		</table>
+	</body>
+</html>
